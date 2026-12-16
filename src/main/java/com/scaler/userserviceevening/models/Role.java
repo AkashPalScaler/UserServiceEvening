@@ -1,6 +1,6 @@
 package com.scaler.userserviceevening.models;
 
 public enum Role {
-    USER,
+    CUSTOMER,
     ADMIN
 }
