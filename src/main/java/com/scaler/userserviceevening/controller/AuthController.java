@@ -55,6 +55,7 @@ public class AuthController {
 
     @GetMapping("/validate")
     public ResponseEntity<UserDto> validateToken(@RequestHeader("Authorization") String authHeader) {
+        System.out.println("authHeader: " + authHeader);
         if(authHeader == null || !authHeader.startsWith("Bearer ")) {
             return new ResponseEntity<>(HttpStatus.UNAUTHORIZED);
         }
